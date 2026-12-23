@@ -96,7 +96,7 @@
     "jsonwebtoken": "^9.0.2",
     "kubo-rpc-client": "^5.1.0",
     "lru-cache": "^10.4.3",
-    "uuid": "^11.1.0",
+    "uuid": "^14.0.3",
     "ws": "^8.18.0"
   },
   "overrides": {
